@@ -1,0 +1,9 @@
+{
+  "name": "Nutricycle - Women's AI Nutritionist",
+  "description": "An AI-powered nutrition platform specialized in female physiology, hormonal cycles, and regional adaptation.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
